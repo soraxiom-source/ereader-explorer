@@ -1,0 +1,10 @@
+results/
+__pycache__/
+*.pyc
+*.gba
+*.bin
+*.elf
+*.dis
+*.sav
+test/cart/
+.DS_Store
